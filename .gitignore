@@ -1,0 +1,44 @@
+# 运行产物与下载物：不进仓库
+.venv/
+build/
+dist/
+data/
+logs/
+cache/
+models/
+tools/ffmpeg/
+.acl-recovery/
+.tmp/
+.pip-cache/
+.pytest_cache/
+
+# 素材与导出（版权/体积）
+素材/
+*.mp4
+*.mkv
+*.mov
+*.flv
+*.wav
+*.m4a
+
+# 生成物
+*.zip
+*.srt
+*.ass
+!docs/**/*.srt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# 本机配置
+*.local.toml
